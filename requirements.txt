@@ -1,0 +1,6 @@
+llama-cpp-python>=0.2.23
+typing-extensions
+fastapi
+uvicorn
+llama-cpp-python
+pydantic
